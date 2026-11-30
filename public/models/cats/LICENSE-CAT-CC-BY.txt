@@ -1,0 +1,12 @@
+Realistic cat base model attribution
+
+Base model: "An Animated Cat" by Evil_Katz on Sketchfab.
+Source: https://sketchfab.com/3d-models/none-aec25699660043a29595f9572149d1e8
+Underlying model: "Cat [Murdered: Soul Suspect]" by is.
+License: Creative Commons Attribution 4.0 International (CC BY 4.0).
+License text: https://creativecommons.org/licenses/by/4.0/
+
+Changes: normalized scale and ground contact, renamed the idle animation,
+recolored the fur texture into four variants, and adjusted real-time materials.
+
+The original model and license notices are retained with this project.

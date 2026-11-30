@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "project": "Mlife",
+  "reviewedOn": "2026-11-29",
+  "scope": "Runtime assets shipped under public/. Source-code dependencies are listed separately.",
+  "statusDefinitions": {
+    "cleared": "A license or embedded permission was verified for the intended use.",
+    "conditional": "Use is allowed only while the listed conditions are satisfied; this is not an unconditional clearance.",
+    "blocked": "Do not publish the affected build until the rights issue is resolved or the asset is replaced."
+  },
+  "publicationBlockers": [
+    "ferrari"
+  ],
+  "releaseConditions": [
+    "Publish the finished game, not a source archive, asset pack, engine template, or standalone download of Mixamo raw files.",
+    "Resolve or replace ferrari before public release.",
+    "Confirm that the owner of the user-supplied packaging references permits commercial redistribution and adaptation."
+  ],
+  "assets": [
+    {
+      "id": "avatar-vrm",
+      "label": "VRM1_Constraint_Twist_Sample",
+      "status": "cleared",
+      "rightsHolder": "pixiv Inc.",
+      "license": "VRM Public License 1.0",
+      "licenseUrl": "https://vrm.dev/licenses/1.0/",
+      "source": "Embedded VRMC_vrm metadata in the shipped file",
+      "files": [
+        "models/sample.vrm"
+      ],
+      "sha256": {
+        "models/sample.vrm": "12c2b97e95e700783a6a550dc0eee2d7880aeedccef9ae67bc4c5a2f0f2631a2"
+      },
+      "permissions": {
+        "commercialUsage": "corporation",
+        "allowRedistribution": true,
+        "modification": "allowModificationRedistribution",
+        "creditNotation": "unnecessary"
+      },
+      "changes": [
+        "Outfit colors and material assignments",
+        "Black leather shoe material",
+        "Procedural hair clip",
+        "Animation retargeting and interaction pose layers"
+      ]
+    },
+    {
+      "id": "mixamo-xbot",
+      "label": "Xbot character and Mixamo animation clips",
+      "status": "conditional",
+      "rightsHolder": "Adobe / Mixamo",
+      "license": "Mixamo royalty-free game-use terms; raw-file redistribution prohibited",
+      "source": "https://www.mixamo.com/",
+      "evidence": [
+        "https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html",
+        "https://community.adobe.com/t5/mixamo-discussions/mixamo-faq-licensing-royalties-ownership-eula-and-tos/td-p/13234775?profile.language=en"
+      ],
+      "files": [
+        "models/Xbot.glb"
+      ],
+      "sha256": {
+        "models/Xbot.glb": "002f8d269de68e5dce3d25195caf390d1aa359bbfaae3fcf4c8dc78ec36c3ba5"
+      },
+      "conditions": [
+        "Characters and animations may be embedded in a personal, commercial, or nonprofit finished game.",
+        "Do not redistribute the raw character or animation files as a standalone asset, source package, template, DLC, or asset pack.",
+        "Credit is not required by the cited Mixamo FAQ."
+      ],
+      "changes": [
+        "Idle, walk, run, agree, headShake, sad_pose, and sneak_pose clips retargeted onto the VRM skeleton",
+        "Playback speed, stance corrections, hair dynamics, snack poses, and seated poses adjusted at runtime"
+      ]
+    },
+    {
+      "id": "ferrari",
+      "label": "Ferrari 458 Italia by vicent091036",
+      "status": "blocked",
+      "rightsHolder": "vicent091036; exact license not verified",
+      "license": "Unknown — original Sketchfab model page is disabled",
+      "source": "https://sketchfab.com/models/57bf6cc56931426e87494f554df1dab6",
+      "files": [
+        "models/ferrari.glb",
+        "models/draco/gltf/*"
+      ],
+      "sha256": {
+        "models/ferrari.glb": "cafe3f48da6797aa9bde75ca768bc5b57db366575fd233e90df186ae988a876e"
+      },
+      "reason": "The Three.js example credits this model, but a credit is not a redistribution license. The original model page currently reports that the model has been disabled, so its license cannot be verified from the source.",
+      "changes": [
+        "Converted to the project's gray-black physical materials",
+        "Geometry partitioned for butterfly doors",
+        "Wheels, tires, lights, interior details, and rear wing revised at runtime"
+      ],
+      "requiredAction": "Obtain documented permission covering the shipped geometry and commercial redistribution, or replace the car with a suitably licensed model."
+    },
+    {
+      "id": "cats",
+      "label": "Four recolored realistic cat variants",
+      "status": "cleared",
+      "rightsHolder": "Base model by is.; animated upload by Evil_Katz",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://sketchfab.com/3d-models/an-animated-cat-aec25699660043a29595f9572149d1e8",
+      "underlyingSource": "https://sketchfab.com/3d-models/cat-murdered-soul-suspect-836312def1b84e588866500a2bf79f0f",
+      "files": [
+        "models/cats/LICENSE-CAT-CC-BY.txt",
+        "models/cats/black_shorthair.glb",
+        "models/cats/orange_tabby.glb",
+        "models/cats/silver_tabby.glb",
+        "models/cats/white_longhair.glb"
+      ],
+      "sha256": {
+        "models/cats/black_shorthair.glb": "bf9b153cbbb2cf6d1336f3a9286c7779c6139ecf6c77952f7e9ed58a912f550b",
+        "models/cats/orange_tabby.glb": "0daa891391cbcac56a730ba9303beff096c7cb661d60647268ffbe4625ec985c",
+        "models/cats/silver_tabby.glb": "0eb75b645771b8b230723a19b6adb8b5e18ab07ec9cdaf0d0e37d03c03879ca9",
+        "models/cats/white_longhair.glb": "d0f70d3753f067ed24bb4e86f479295334b6dc4eea840ba990a736e3ab080945"
+      },
+      "attribution": "“An Animated Cat” by Evil_Katz, based on “Cat [Murdered: Soul Suspect]” by is., licensed under CC BY 4.0. Changes: normalized scale and ground contact, renamed the idle animation, recolored fur into four variants, and adjusted real-time materials.",
+      "evidence": [
+        "Sketchfab page displays CC Attribution and links the underlying model by is. under CC BY 4.0.",
+        "The local conversion chain preserves the Sketchfab_model root and 79-node/3-mesh/1-skin topology before variant export.",
+        "LICENSE-CAT-CC-BY.txt is shipped beside the four variants."
+      ]
+    },
+    {
+      "id": "polyhaven-table",
+      "label": "Small Wooden Table 01 by Ulan Cabanilla",
+      "status": "cleared",
+      "rightsHolder": "Ulan Cabanilla / Poly Haven",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://polyhaven.com/a/small_wooden_table_01",
+      "files": [
+        "models/cat-cafe-table/small_wooden_table_01.gltf",
+        "models/cat-cafe-table/small_wooden_table_01.bin",
+        "models/cat-cafe-table/textures/*"
+      ],
+      "sha256": {
+        "models/cat-cafe-table/small_wooden_table_01.gltf": "0428be43dc295de29aab0a552fdb5dda1ee49641db6c227f0fb6500bf933751f",
+        "models/cat-cafe-table/small_wooden_table_01.bin": "f0ca88dac6cf094e1ba260ee1bc21756a84a27b5456bcf45bda2227819458d84",
+        "models/cat-cafe-table/textures/small_wooden_table_01_arm_2k.jpg": "1c7709c844ab8c1530e0d08459f59758d71bf46ed309e88f9f5e80a43392faf5",
+        "models/cat-cafe-table/textures/small_wooden_table_01_diff_2k.jpg": "90cc53a6e15d0043c358d3a6295a479852ab12856feca7a1c5d8016eddfe50b7",
+        "models/cat-cafe-table/textures/small_wooden_table_01_nor_gl_2k.jpg": "a35ea1017c6c12566b60effca01ba1ee7dc0abed8c13c5ed59c9994f782f1295"
+      },
+      "changes": [
+        "Placed and scaled as cat-cafe furniture",
+        "Real-time material and lighting adjustments"
+      ]
+    },
+    {
+      "id": "polyhaven-pbr",
+      "label": "Poly Haven PBR material sets and night HDRI",
+      "status": "cleared",
+      "rightsHolder": "Poly Haven contributors",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "source": "https://polyhaven.com/",
+      "files": [
+        "assets/manifest.json",
+        "assets/asphalt_*",
+        "assets/sidewalk_*",
+        "assets/tile_*",
+        "assets/metal_*",
+        "assets/wall_*",
+        "assets/grate_*",
+        "assets/sakura_*",
+        "assets/night_env.hdr"
+      ],
+      "sha256": {
+        "assets/manifest.json": "216d7585a5496ea2c18447b8c86e12cd7d53daeeb9dfa33715808a2375d7acc6"
+      },
+      "changes": [
+        "Six normal maps converted losslessly from PNG to WebP; decoded pixels were compared and matched.",
+        "Runtime tiling, roughness, normal strength, and environment lighting adjustments.",
+        "Release packaging re-encoded maps for the 50 MiB site artifact: diffuse/ARM as WebP q86-q88, the heavily sampled normals as 4:4:4 JPEG q95 (WebP 4:2:0 measured only 23-29 dB PSNR on them), the rest as WebP q92."
+      ]
+    },
+    {
+      "id": "packaging-artwork",
+      "label": "User-supplied packaging reference artwork and derived print bases",
+      "status": "conditional",
+      "rightsHolder": "User-supplied; independent rights holder not verified",
+      "license": "No independent redistribution license verified",
+      "source": "User-provided reference material",
+      "files": [
+        "assets/ref-bag1.webp",
+        "assets/ref-cup1.jpg",
+        "assets/ref-pack1.jpg",
+        "assets/chips-chili-bbq.webp",
+        "assets/chips-green-blue.webp",
+        "assets/chips-print-base.webp",
+        "assets/chips-purple-cheddar.webp"
+      ],
+      "conditions": [
+        "The user must own or have permission for commercial redistribution and adaptation of the supplied artwork and any visible brands.",
+        "Until that permission is documented, replace these images with original procedural artwork before public release."
+      ],
+      "changes": [
+        "Cropped, color-adjusted, composited, and used as in-game package prints",
+        "Runtime image failures fall back to original procedural packaging",
+        "Re-encoded the print sheets to WebP for release packaging; artwork pixels unchanged."
+      ]
+    },
+    {
+      "id": "draco-decoder",
+      "label": "Draco glTF decoder binaries",
+      "status": "cleared",
+      "rightsHolder": "Draco authors; distributed with Three.js examples",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+      "source": "https://github.com/google/draco",
+      "files": [
+        "models/draco/gltf/*"
+      ],
+      "changes": [
+        "Unmodified decoder payload used to load the compressed car model"
+      ]
+    },
+    {
+      "id": "procedural-content",
+      "label": "Procedural geometry, textures, labels, weather, and synthesized audio",
+      "status": "cleared",
+      "rightsHolder": "Project author",
+      "license": "Project-owned original content",
+      "source": "Generated by project source modules at build time or runtime",
+      "files": [],
+      "notes": "Includes the fictional store branding, procedural merchandise prints and fallback textures, city geometry, cat-cafe furnishings, hair clip, leather grain, rain, snow-removal-era weather code, and Web Audio engine/rain synthesis."
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "three",
+      "version": "0.187.0",
+      "license": "MIT"
+    },
+    {
+      "name": "@pixiv/three-vrm",
+      "version": "3.5.5",
+      "license": "MIT"
+    },
+    {
+      "name": "cannon-es",
+      "version": "0.20.0",
+      "license": "MIT"
+    },
+    {
+      "name": "@drawcall/animate",
+      "version": "0.7.0",
+      "license": "MIT"
+    },
+    {
+      "name": "vite",
+      "version": "8.4.0",
+      "license": "MIT",
+      "role": "build-only development dependency"
+    }
+  ],
+  "excludedUnusedAssets": [
+    {
+      "files": [
+        "public/models/cat-cafe.glb",
+        "public/models/cat-cafe-low.glb"
+      ],
+      "archive": "C:/Users/you微卜/Tools/CatCafeAssets/archive/unused-public-models/"
+    },
+    {
+      "files": [
+        "six original PNG normal maps replaced by verified lossless WebP"
+      ],
+      "archive": "C:/Users/you微卜/Tools/CatCafeAssets/archive/lossless-normal-originals/"
+    }
+  ]
+}

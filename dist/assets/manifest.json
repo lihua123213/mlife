@@ -1,0 +1,196 @@
+{
+  "generatedAt": "2026-11-19T09:28:55.766Z",
+  "license": "Textures: Poly Haven, CC0",
+  "materials": {
+    "sakura": {
+      "source": "sakura_bark",
+      "label": "樱花树皮",
+      "ok": true,
+      "maps": {
+        "diffuse": {
+          "file": "sakura_diffuse.webp",
+          "size": "2k",
+          "kb": 1304
+        },
+        "normal": {
+          "file": "sakura_normal.webp",
+          "size": "2k",
+          "kb": 1643
+        },
+        "arm": {
+          "file": "sakura_arm.webp",
+          "size": "2k",
+          "kb": 1312
+        }
+      }
+    },
+    "asphalt": {
+      "source": "asphalt_02",
+      "label": "车道路面",
+      "ok": true,
+      "maps": {
+        "diffuse": {
+          "file": "asphalt_diffuse.webp",
+          "size": "2k",
+          "kb": 1705
+        },
+        "normal": {
+          "file": "asphalt_normal.jpg",
+          "size": "2k",
+          "kb": 5058
+        },
+        "arm": {
+          "file": "asphalt_arm.webp",
+          "size": "2k",
+          "kb": 1176
+        }
+      }
+    },
+    "sidewalk": {
+      "source": "concrete_pavement_02",
+      "label": "人行道混凝土",
+      "ok": true,
+      "maps": {
+        "diffuse": {
+          "file": "sidewalk_diffuse.webp",
+          "size": "2k",
+          "kb": 1350
+        },
+        "normal": {
+          "file": "sidewalk_normal.jpg",
+          "size": "2k",
+          "kb": 6170
+        },
+        "arm": {
+          "file": "sidewalk_arm.webp",
+          "size": "2k",
+          "kb": 272
+        }
+      }
+    },
+    "tile": {
+      "source": "concrete_tiles",
+      "label": "店内瓷砖",
+      "ok": true,
+      "maps": {
+        "diffuse": {
+          "file": "tile_diffuse.webp",
+          "size": "1k",
+          "kb": 273
+        },
+        "normal": {
+          "file": "tile_normal.jpg",
+          "size": "1k",
+          "kb": 918
+        },
+        "arm": {
+          "file": "tile_arm.webp",
+          "size": "1k",
+          "kb": 136
+        }
+      }
+    },
+    "metal": {
+      "source": "metal_plate",
+      "label": "金属板",
+      "ok": true,
+      "maps": {
+        "diffuse": {
+          "file": "metal_diffuse.webp",
+          "size": "1k",
+          "kb": 126
+        },
+        "normal": {
+          "file": "metal_normal.webp",
+          "size": "1k",
+          "kb": 241
+        },
+        "arm": {
+          "file": "metal_arm.webp",
+          "size": "1k",
+          "kb": 255
+        }
+      }
+    },
+    "wall": {
+      "source": "painted_concrete_02",
+      "label": "建筑外墙",
+      "ok": true,
+      "maps": {
+        "diffuse": {
+          "file": "wall_diffuse.webp",
+          "size": "1k",
+          "kb": 26
+        },
+        "normal": {
+          "file": "wall_normal.webp",
+          "size": "1k",
+          "kb": 224
+        },
+        "arm": {
+          "file": "wall_arm.webp",
+          "size": "1k",
+          "kb": 61
+        }
+      }
+    },
+    "grate": {
+      "source": "metal_grate_rusty",
+      "label": "排水格栅",
+      "ok": true,
+      "maps": {
+        "diffuse": {
+          "file": "grate_diffuse.webp",
+          "size": "1k",
+          "kb": 251
+        },
+        "normal": {
+          "file": "grate_normal.jpg",
+          "size": "1k",
+          "kb": 734
+        },
+        "arm": {
+          "file": "grate_arm.webp",
+          "size": "1k",
+          "kb": 246
+        }
+      }
+    }
+  },
+  "hdris": {
+    "night_env": {
+      "source": "dikhololo_night",
+      "label": "夜景环境光",
+      "ok": true,
+      "file": "night_env.hdr",
+      "size": "1k",
+      "kb": 1704
+    }
+  },
+  "files": [
+    "asphalt_arm.webp",
+    "asphalt_diffuse.webp",
+    "asphalt_normal.jpg",
+    "grate_arm.webp",
+    "grate_diffuse.webp",
+    "grate_normal.jpg",
+    "metal_arm.webp",
+    "metal_diffuse.webp",
+    "metal_normal.webp",
+    "night_env.hdr",
+    "sakura_arm.webp",
+    "sakura_diffuse.webp",
+    "sakura_normal.webp",
+    "sidewalk_arm.webp",
+    "sidewalk_diffuse.webp",
+    "sidewalk_normal.jpg",
+    "tile_arm.webp",
+    "tile_diffuse.webp",
+    "tile_normal.jpg",
+    "wall_arm.webp",
+    "wall_diffuse.webp",
+    "wall_normal.webp"
+  ],
+  "totalMB": 54.2,
+  "hdriNote": "fetched directly from dl.polyhaven.org predictable path"
+}

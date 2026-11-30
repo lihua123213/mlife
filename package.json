@@ -1,0 +1,25 @@
+{
+  "name": "mlife",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5178",
+    "build": "vite build",
+    "preview": "vite preview --port 5179",
+    "test": "node --test",
+    "assets": "node tools/fetch-assets.mjs"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@drawcall/animate": "^0.7.0",
+    "@pixiv/three-vrm": "^3.5.5",
+    "cannon-es": "0.20.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}
